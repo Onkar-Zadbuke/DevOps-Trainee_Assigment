@@ -1,0 +1,10 @@
+docker build -t your-dockerhub-username/wisecow:latest .
+docker push your-dockerhub-username/wisecow:latest
+
+kubectl apply -f wisecow-deployment.yaml
+kubectl apply -f wisecow-service.yaml
+
+kubectl get pods
+kubectl get svc
+
+nc <node-ip> <node-port>
